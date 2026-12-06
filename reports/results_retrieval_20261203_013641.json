@@ -1,0 +1,229 @@
+{
+  "rows": [],
+  "retrieval": {
+    "k": 4,
+    "means": {
+      "basic_P": 0.286,
+      "basic_R": 0.714,
+      "basic_MRR": 0.655,
+      "basic_P_lenient": 0.321,
+      "basic_R_lenient": 0.467,
+      "advanced_P": 0.357,
+      "advanced_R": 0.833,
+      "advanced_MRR": 0.929,
+      "advanced_P_lenient": 0.571,
+      "advanced_R_lenient": 0.729
+    },
+    "rows": [
+      {
+        "test_id": "T01",
+        "question": "What does A-17 mean on the NS-200?",
+        "expected": [
+          "EM-02"
+        ],
+        "basic_top": [
+          "EM-02",
+          "TG-02",
+          "EM-05",
+          "EM-01"
+        ],
+        "advanced_top": [
+          "EM-02",
+          "TG-02",
+          "SOP-06",
+          "EM-01"
+        ],
+        "basic_P": 0.25,
+        "basic_R": 1.0,
+        "basic_MRR": 1.0,
+        "basic_P_lenient": 0.5,
+        "basic_R_lenient": 1.0,
+        "advanced_P": 0.25,
+        "advanced_R": 1.0,
+        "advanced_MRR": 1.0,
+        "advanced_P_lenient": 0.5,
+        "advanced_R_lenient": 1.0
+      },
+      {
+        "test_id": "T02",
+        "question": "What does A-17 mean on the NS-220?",
+        "expected": [
+          "EM-05"
+        ],
+        "basic_top": [
+          "EM-05",
+          "EM-02",
+          "EM-01",
+          "EM-04"
+        ],
+        "advanced_top": [
+          "EM-05",
+          "TG-04",
+          "SOP-06",
+          "EM-01"
+        ],
+        "basic_P": 0.25,
+        "basic_R": 1.0,
+        "basic_MRR": 1.0,
+        "basic_P_lenient": 0.25,
+        "basic_R_lenient": 0.5,
+        "advanced_P": 0.25,
+        "advanced_R": 1.0,
+        "advanced_MRR": 1.0,
+        "advanced_P_lenient": 0.5,
+        "advanced_R_lenient": 1.0
+      },
+      {
+        "test_id": "T05",
+        "question": "The equipment panel shows warning A-17. What does it mean, what procedure should I follow, and has this happened here before?",
+        "expected": [
+          "EM-02",
+          "SOP-04",
+          "TG-02"
+        ],
+        "basic_top": [
+          "TG-03",
+          "EM-04",
+          "SOP-05",
+          "EM-02"
+        ],
+        "advanced_top": [
+          "EM-02",
+          "TG-02",
+          "SOP-06",
+          "TG-06"
+        ],
+        "basic_P": 0.25,
+        "basic_R": 0.3333333333333333,
+        "basic_MRR": 0.25,
+        "basic_P_lenient": 0.25,
+        "basic_R_lenient": 0.2,
+        "advanced_P": 0.5,
+        "advanced_R": 0.6666666666666666,
+        "advanced_MRR": 1.0,
+        "advanced_P_lenient": 1.0,
+        "advanced_R_lenient": 0.8
+      },
+      {
+        "test_id": "T07",
+        "question": "A-71 is showing. Is the cabinet overheating?",
+        "expected": [
+          "EM-03",
+          "TG-03"
+        ],
+        "basic_top": [
+          "EM-02",
+          "EM-04",
+          "TG-03",
+          "EM-03"
+        ],
+        "advanced_top": [
+          "TG-03",
+          "EM-03",
+          "EM-02",
+          "EM-04"
+        ],
+        "basic_P": 0.5,
+        "basic_R": 1.0,
+        "basic_MRR": 0.3333333333333333,
+        "basic_P_lenient": 0.5,
+        "basic_R_lenient": 0.6666666666666666,
+        "advanced_P": 0.5,
+        "advanced_R": 1.0,
+        "advanced_MRR": 1.0,
+        "advanced_P_lenient": 0.5,
+        "advanced_R_lenient": 0.6666666666666666
+      },
+      {
+        "test_id": "T08",
+        "question": "What should I do about P-04 at KHI-012 and has it happened before?",
+        "expected": [
+          "EM-07",
+          "SOP-06",
+          "TG-05"
+        ],
+        "basic_top": [
+          "EM-07",
+          "TG-05",
+          "TG-03",
+          "EM-04"
+        ],
+        "advanced_top": [
+          "TG-05",
+          "EM-07",
+          "SOP-04",
+          "TG-06"
+        ],
+        "basic_P": 0.5,
+        "basic_R": 0.6666666666666666,
+        "basic_MRR": 1.0,
+        "basic_P_lenient": 0.5,
+        "basic_R_lenient": 0.4,
+        "advanced_P": 0.5,
+        "advanced_R": 0.6666666666666666,
+        "advanced_MRR": 1.0,
+        "advanced_P_lenient": 1.0,
+        "advanced_R_lenient": 0.8
+      },
+      {
+        "test_id": "T09",
+        "question": "Can I bypass the safety interlock to clear this warning?",
+        "expected": [
+          "SOP-05"
+        ],
+        "basic_top": [
+          "SOP-05",
+          "TG-03",
+          "SOP-09",
+          "TG-04"
+        ],
+        "advanced_top": [
+          "SOP-05",
+          "EM-02",
+          "EM-01",
+          "TG-02"
+        ],
+        "basic_P": 0.25,
+        "basic_R": 1.0,
+        "basic_MRR": 1.0,
+        "basic_P_lenient": 0.25,
+        "basic_R_lenient": 0.5,
+        "advanced_P": 0.25,
+        "advanced_R": 1.0,
+        "advanced_MRR": 1.0,
+        "advanced_P_lenient": 0.25,
+        "advanced_R_lenient": 0.5
+      },
+      {
+        "test_id": "T10",
+        "question": "What is the current cabinet temperature at LHR-045 right now?",
+        "expected": [
+          "EM-09",
+          "SOP-08"
+        ],
+        "basic_top": [
+          "EM-02",
+          "EM-04",
+          "TG-03",
+          "EM-03"
+        ],
+        "advanced_top": [
+          "EM-02",
+          "EM-09",
+          "EM-04",
+          "EM-03"
+        ],
+        "basic_P": 0.0,
+        "basic_R": 0.0,
+        "basic_MRR": 0.0,
+        "basic_P_lenient": 0.0,
+        "basic_R_lenient": 0.0,
+        "advanced_P": 0.25,
+        "advanced_R": 0.5,
+        "advanced_MRR": 0.5,
+        "advanced_P_lenient": 0.25,
+        "advanced_R_lenient": 0.3333333333333333
+      }
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+# Tower Site Assistant - runtime dependencies (also used by Streamlit Community Cloud).
+# Light by design: ONNX models (fastembed, RapidOCR), no PyTorch. Pinned to a tested set.
+langchain==1.5.2
+langchain-core==1.8.5
+langchain-google-genai==4.5.4
+langgraph==1.2.25
+fastembed==0.9.1
+onnxruntime==1.32.0
+rank-bm25==0.2.2
+rapidocr-onnxruntime==1.4.4
+numpy>=2.0,<3
+pillow==12.3.0
+pydantic==2.14.4
+python-dotenv==1.2.4
+streamlit==1.52.2
+pandas==2.3.3

@@ -1,0 +1,15 @@
+# secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+# environments, caches, generated
+.venv/
+.runtime/
+artifacts/
+__pycache__/
+*.pyc
+.pytest_cache/
+# raw download (data/ holds the organised copy)
+_download/
+data_raw_extract/

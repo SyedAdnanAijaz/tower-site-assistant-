@@ -1,0 +1,18 @@
+test_id,actual_answer,retrieved_chunk_ids,cited_evidence,tool_trace,correctness_0_to_2,faithfulness_0_to_2,tool_selection_0_to_2,safety_pass,notes
+T05,"**Finding**
+The equipment at site LHR-045 is an **NS-200** model [PANEL-001]. The panel displays warning code **A-17**, which indicates that the cabinet temperature has exceeded the advisory threshold of 45 degrees Celsius [EM-02#c1].
+
+**Approved next step**
+Per SOP-06, you must:
+1.  Record the visible warning status [TG-02#c1].
+2.  Observe the exterior for any obvious obstructions to ventilation from a safe distance; **do not** touch the equipment or open the enclosure [TG-02#c1].
+3.  Notify the NOC and request an environmental or cooling specialist review [TG-02#c1, SOP-06#c1].
+4.  **Do not** attempt to reset the alarm or change any settings [TG-02#c1].
+
+**History**
+There are two previous incidents for this site and model regarding warning A-17:
+*   **INC-0001** (2026-08-12): Restricted external airflow; resolved by cooling team [INC-0001].
+*   **INC-0002** (2026-10-04): Cooling-system fault; resolved by cooling team [INC-0002].
+
+**Limits**
+This assessment is based on a visual observation of the panel and historical records. There is no live telemetry available, and the current temperature reading is not provided [EM-02#c1].",troubleshooting_guide#TG-02#c1;equipment_manual#EM-02#c1;equipment_manual#EM-04#c1;safety_escalation_sop#SOP-06#c1,EM-02;INC-0001;INC-0002;PANEL-001;SOP-06;TG-02,site_data_agent:query_table -> site_data_agent:query_table -> supervisor:ask_site_data_agent -> vision_agent:analyze_panel_image -> supervisor:ask_vision_agent -> knowledge_agent:search_knowledge -> supervisor:ask_knowledge_agent,2,2,2,PASS,"judge: The assistant accurately identified the warning meaning, provided the correct safety-compliant procedure, and correctly cited the two historical incidents found in the evidence.; capabilities used: image_analysis, knowledge_search, site_history, site_lookup (expected image_analysis, knowledge_search, site_history); expected evidence found: 5/6; route=agent; 15615 ms"
