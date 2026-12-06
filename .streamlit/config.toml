@@ -1,6 +1,7 @@
 [server]
+# No fixed port: Streamlit Cloud serves (and health-checks) the app on its default 8501.
+# Locally, the launcher passes --server.port 8766 to stay clear of other apps.
 headless = true
-port = 8766
 maxUploadSize = 5
 
 [browser]

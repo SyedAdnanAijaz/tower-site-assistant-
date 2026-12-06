@@ -127,7 +127,7 @@ Issues found during evaluation, and fixed:
 py -3.11 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install --no-cache-dir -r requirements.txt pytest
 Copy-Item .env.example .env        # then put your GOOGLE_API_KEY in .env
-.\.venv\Scripts\python.exe -m streamlit run streamlit_app.py     # http://localhost:8766
+.\.venv\Scripts\python.exe -m streamlit run streamlit_app.py --server.port 8766   # http://localhost:8766
 .\.venv\Scripts\python.exe -m pytest                                # 33 offline tests (no API key needed)
 ```
 
