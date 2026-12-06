@@ -1,5 +1,7 @@
 # Tower Site Assistant
 
+**Live app: https://tower-site-assistant-adnan.streamlit.app/**. Paste your own Gemini API key in the sidebar (it is kept only in your browser session), then try the **T05 · main case** button.
+
 **Module 8 · Session 3 workshop.** A read-only assistant for field engineers. It explains panel warnings, finds the approved procedure, looks up site and incident history, and reads panel photos, citing its evidence for every claim.
 All equipment, codes, sites and records are **fictional training data**, not an operational guide.
 
